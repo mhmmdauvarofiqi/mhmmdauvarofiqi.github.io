@@ -1,0 +1,68 @@
+/* Mengatur tampilan keseluruhan halaman */
+body {
+    background-color: lightgray;
+    font-family: Arial;
+    margin: 20px;
+    padding: 20px;
+}
+
+/* Mengatur judul utama */
+h1 {
+    color: darkblue;
+    font-size: 32px;
+    text-align: center;
+}
+
+/* Mengatur subjudul */
+h2 {
+    color: darkblue;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+/* Mengatur teks paragraf */
+p {
+    color: black;
+    font-size: 16px;
+}
+
+/* Mengatur tampilan daftar (list) */
+ul {
+    background-color: white;
+    padding: 15px 30px;
+    border: 1px solid black;
+}
+
+/* Mengatur tampilan tautan (link) */
+a {
+    color: blue;
+    font-weight: bold;
+}
+
+/* Mengatur tampilan gambar profil */
+img {
+    width: 200px;
+    height: 200px;
+    border: 2px solid darkblue;
+}
+
+/* Mengatur kolom input dan tombol */
+input {
+    padding: 8px;
+    border: 1px solid black;
+    margin-right: 5px;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border: 1px solid darkblue;
+}
+
+/* Contoh Class Selector (sesuai materi 4.3) */
+.highlight {
+    color: red;
+    font-weight: bold;
+}
